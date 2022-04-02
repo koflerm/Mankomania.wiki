@@ -28,4 +28,4 @@ In a mixed environment of…
 
 If applied, this commit will *\<your commit message / subject here\>*
 
-Source:  https://gist.github.com/robertpainsi/b632364184e70900af4ab688decf6f53
+This page is a snippet from the following page: https://gist.github.com/robertpainsi/b632364184e70900af4ab688decf6f53
