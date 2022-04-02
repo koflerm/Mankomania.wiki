@@ -1,1 +1,1 @@
-![Mockups](https://ibb.co/PjrBDrX)
+[[https://github.com/koflerm/Mankomania/blob/develop/docs/images/mockups.png|alt=mockups]]
