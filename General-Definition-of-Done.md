@@ -1,0 +1,4 @@
+- Code has been pushed
+- Pull request has been created
+- Tests have been written for the implemented code
+- All previous tests run successful
