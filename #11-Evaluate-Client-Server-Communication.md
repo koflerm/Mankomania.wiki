@@ -11,4 +11,5 @@ The client programming language is Java.
 
 # Possible Implementation
 ![image](https://user-images.githubusercontent.com/62890716/162609673-959aac5c-84ee-4c31-9343-30715077290b.png)
+
 Source: https://socket.io/docs/v3/rooms
