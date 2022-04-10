@@ -7,6 +7,7 @@ The client programming language is Java.
 2. The client can send a "search for players" request to the server.
 3. The server response back available players.
 4. If all clients are ready, the server creates a game session for the players.
+
 *The game starts*
 
 # Possible Implementation
