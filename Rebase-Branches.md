@@ -1,5 +1,4 @@
-```$ cd /my/repo
-$ git checkout my-feature-branch
+```$ git checkout feature/name
 $ git fetch
-$ git rebase origin/master
-$ git push -f origin/my-feature-branch
+$ git rebase origin/develop
+$ git push -f
