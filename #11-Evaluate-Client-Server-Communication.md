@@ -16,6 +16,7 @@ The client programming language is Java.
 Source: https://socket.io/docs/v3/rooms
 
 
+
 # Connection-Methods:
 
 Client joins a lobby:
