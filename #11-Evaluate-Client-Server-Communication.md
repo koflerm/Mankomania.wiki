@@ -20,10 +20,12 @@ Source: https://socket.io/docs/v3/rooms
 
 Client joins a lobby:
 > Client emits to server: "join-room" (event)
+
 > Server emits to all clients: String-Array with the IDs of the clients in the lobby.
 
 Client is ready:
 > Client emits to server: "readyForGame" (Event)
+
 > Server emits to all clients, when all the clients are ready: "startGame" (event)
 
 Client leaves game:
