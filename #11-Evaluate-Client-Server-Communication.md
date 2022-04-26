@@ -22,7 +22,7 @@ Source: https://socket.io/docs/v3/rooms
 Client joins a lobby:
 > Client emits to server: "join-room" (event)
 
-> Server emits to all clients: String-Array with the IDs of the clients in the lobby.
+> Server emits to all clients: args[0] lobbyID; args[1] String-Array with the IDs of the clients in the lobby.
 
 Client is ready:
 > Client emits to server: "readyForGame" (Event)
