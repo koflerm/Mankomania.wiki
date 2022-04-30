@@ -32,4 +32,4 @@ Client is ready:
 Client leaves game:
 > Client calls "disconnect", "off" and "close" (Socket.IO-Methods).
 
-# //deprecated
+# //This wiki is deprecated
