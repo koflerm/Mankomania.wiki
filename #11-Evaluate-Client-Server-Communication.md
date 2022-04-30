@@ -1,4 +1,4 @@
-# //Outdated
+# //deprecated
 
 # Java or Node.js
 The program language for the server will be selected.
