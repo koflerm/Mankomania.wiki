@@ -1,3 +1,5 @@
+# //Outdated
+
 # Java or Node.js
 The program language for the server will be selected.
 The client programming language is Java.
