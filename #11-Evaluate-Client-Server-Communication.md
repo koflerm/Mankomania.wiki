@@ -1,5 +1,3 @@
-# //deprecated
-
 # Java or Node.js
 The program language for the server will be selected.
 The client programming language is Java.
@@ -34,3 +32,4 @@ Client is ready:
 Client leaves game:
 > Client calls "disconnect", "off" and "close" (Socket.IO-Methods).
 
+# //deprecated
