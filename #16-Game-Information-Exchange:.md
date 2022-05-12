@@ -1,5 +1,6 @@
 # Players Object (from Server)
 
+```
 [
   {
     playerIndex: 1,
@@ -46,10 +47,10 @@
     }
   }
 ]
-
+```
 
  # Example:
- [
+ ```[
    {
      playerIndex: int,
      socket: 'char',
@@ -72,4 +73,4 @@
        'DryOil PLC' => int
      }
    }
- ]
+ ]```
