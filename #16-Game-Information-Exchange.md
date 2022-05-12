@@ -1,4 +1,4 @@
-# Players Object (from Server)
+# Players Object (from Server):
 
 ```
 [
