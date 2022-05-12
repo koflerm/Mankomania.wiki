@@ -1,24 +1,16 @@
 # Players Object (from Server)
 
 [
-
   {
-
     playerIndex: 1,
-
     socket: '-moGDGcCKROQj9SaAAAv',
-
     money: 1000000,
-
     position: 0,
-
     stocks: Map(3) {
-
       'HardSteel PLC' => 0,
       'ShortCircuit PLC' => 0,
       'DryOil PLC' => 0
     }
-
   },
   {
     playerIndex: 2,
