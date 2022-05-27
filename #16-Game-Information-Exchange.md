@@ -1,7 +1,8 @@
 # Start Phase
+[Loop Diagramm](https://whimsical.com/game-loop-8K9XELxkR6KBxPZzBanAng)
 If the lobby is full (4 Players), the Server send to the cleints the event `io.in(room.id).emit('START_GAME', room.id, room)`. The second parameter (room) contains the room.players object.
 
-`{
+```{
     "A5MfiQGFeJwNiY9SAAAF": {
         "socket": "A5MfiQGFeJwNiY9SAAAF",
         "playerIndex": 1,
@@ -62,14 +63,16 @@ If the lobby is full (4 Players), the Server send to the cleints the event `io.i
         "dice_2": 0,
         "dice_Count": 0
     }
-}`
+}
+```
 
 The next step is to choose the two stocks. 
 For that, the client will create a object ` const stock = {
             HardSteel_PLC: 2,
             ShortCircuit_PLC: 0,
             DryOil_PLC : 0
-        }`
+        }
+
 and send it to the server,
 `socket.emit("CHOSE_STOCKS", lobby, stock)`
 
