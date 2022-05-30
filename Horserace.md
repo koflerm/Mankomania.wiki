@@ -1,6 +1,6 @@
 The horse race minigame includes a horse race with 4 horses (one horse for every player) which randomly move forward.
 
-Game Loop:
+# Current implementation of the Game Loop:
 1) The horse race screen starts
 2) It is randomly determined what horse will make the next move forward (only single moves)
 3) The selected horse moves forward 
