@@ -1,0 +1,1 @@
+This section includes information how the minigames were implemented
