@@ -98,5 +98,9 @@ Loop the array and check if the socketID eqauls your id, if this is true roll th
 `socket.emit('ROLE_THE_HIGHEST_DICE_AGAIN', lobby, diceCounts, winner.length)`
 This loop will last unit we have an winner.
 
+# Game Phase
+![image](https://user-images.githubusercontent.com/29062595/170957717-6fbecb79-1dbc-43fe-84ad-fc5d78685ceb.png)
+
+
 
 
