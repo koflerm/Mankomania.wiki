@@ -1,6 +1,6 @@
 # Start Phase
 [Loop Diagramm](https://whimsical.com/game-loop-8K9XELxkR6KBxPZzBanAng)
-If the lobby is full (4 Players), the Server send to the cleints the event `io.in(room.id).emit('START_GAME', room.id, room)`. The second parameter (room) contains the room.players object.
+If the lobby is full (4 Players), the Server send to the cleints the event `io.in(room.id).emit('START_GAME', room.id, room.players)`. The second parameter (room) contains the room.players object.
 
 ```{
     "A5MfiQGFeJwNiY9SAAAF": {
@@ -82,7 +82,7 @@ If all clients have selected their stocks the server send an event to the client
 After this event the client will roll the highest dice and send the result bach to the server.
 The result should be saved in an array. 
 `diceCounts = [dice1, dice2]`
-`socket.emit('ROLE_THE_HIGHEST_DICE', lobby, diceCounts)`
+` io.in(room).emit('ROLE_THE_HIGHEST_DICE', rooms[room].players);`
 
 If all clients have send their reults to the server, the server will check if we have one winner. 
 
