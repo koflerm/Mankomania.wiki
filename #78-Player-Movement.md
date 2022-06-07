@@ -22,7 +22,7 @@ diceCounts --> Array with dice_1 and dice_2\
 (Optional) --> check if 6er Pasch
 
 After that, the Client will begin to move and after each field, update the player object with the new position. After that send and event to the server.
-`socket.emit(‘UPDATE_PLAYER_POISITION’, lobby, position)`\
+`socket.emit(‘UPDATE_PLAYER_POSITION’, lobby, position)`\
 lobby --> room\
 position --> current field\
 
@@ -41,7 +41,7 @@ Client will display who has the turn.
 
 
 For updating the player position for the player who has the turn implement the following event.\
-`socket.on(‘UPDATE_PLAYER_POISITION’, socket, fieldNumber)`\
+`socket.on(‘UPDATE_PLAYER_POSITION’, socket, fieldNumber)`\
 socket --> id of the player who has the turn\
 fieldNumber --> current field of the player\
 Each time, update the player object and the player position on the map.
