@@ -1,5 +1,5 @@
 # Java or Node.js
-The program language for the server will be selected.
+The program language for the server is Node.js.
 The client programming language is Java.
 
 # Connection Evaluation
