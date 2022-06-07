@@ -18,7 +18,7 @@ Client: Display who has the Turn (search in the players object where `yourTurn =
 The Client will role the dice and after that he will emit an eventto the server.
 `socket.emit('ROLE_THE_DICE', lobby, diceCounts)`\
 lobby --> room \
-diceCounts --> Array with dice_1 and dice_2
+diceCounts --> Array with dice_1 and dice_2\
 (Optional) --> check if 6er Pasch
 
 After that, the Client will begin to move and after each field, update the player object with the new position. After that send and event to the server.
