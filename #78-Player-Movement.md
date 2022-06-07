@@ -1,6 +1,6 @@
 The server will send an event to the client `socket.on('START_ROUND', (data, winner)`.
 `Data` represent the players Object and `winner` the Winner(socket).
-The client will update the players object and update the the dice for the players.
+The client will update the players object and update the the dice for the players (UI).
 
 Client will read the winner and display the winner (UI).
 
