@@ -1,4 +1,4 @@
-Events for Fields:
+Events for Fields:\
 Field 1  --> socket.emit('GET_MONEY', 5000)\
 Field 2  --> socket.emit('LOSE_MONEY', 170000)\
 Field 3  --> socket.emit('LOSE_MONEY', 50000)\
@@ -66,6 +66,6 @@ Field 64 --> socket.emit('LOSE_MONEY', 50 000)\
 Field 65 --> socket.emit('LOSE_MONEY', 50 000)\
 Field 66 --> socket.emit('LOSE_MONEY', 10 000)\
 Field 67 --> socket.emit('GET_MONEY', 10 000)\
-Field 68 --> socket.emit('LOSE_MONEY', 100 000)\
+Field 68 --> socket.emit('LOSE_MONEY', 100 000)
 
 
