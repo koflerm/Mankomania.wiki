@@ -53,7 +53,7 @@ Field 51 --> socket.emit('LOSE_MONEY', 100 000)\
 Field 52 --> socket.emit('LOSE_MONEY', 100 000)\
 Field 53 --> socket.emit('LOSE_MONEY', 20 000)\
 Field 54 --> socket.emit('LOSE_MONEY', 50 000)\
-Field 55 --> 
+Field 55 --> \
 Field 56 --> socket.emit('RACE')\
 Field 57 --> socket.emit('GET_MONEY', 10 000)\
 Field 58 --> socket.emit('LOSE_MONEY', 60 000)\
