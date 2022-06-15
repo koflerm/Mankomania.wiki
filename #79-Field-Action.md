@@ -66,6 +66,15 @@ Field 64 --> socket.emit('LOSE_MONEY', 50000)\
 Field 65 --> socket.emit('LOSE_MONEY', 50000)\
 Field 66 --> socket.emit('LOSE_MONEY', 10000)\
 Field 67 --> socket.emit('GET_MONEY', 10000)\
-Field 68 --> socket.emit('LOSE_MONEY', 100000)
+Field 68 --> socket.emit('LOSE_MONEY', 100000)\
 
+Client:\
+socket.on('GET_MONEY', (socket,amount))\
+socket --> socketID who got money\
+amount--> amount of money\
+Client will increase money with amount\
 
+socket.on('LOSE_MONEY', (socket,amount))\
+socket --> socketID who got money\
+amount--> amount of money\
+Client will decrease money with amount\
