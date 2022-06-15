@@ -33,11 +33,13 @@ Client will send event to server `socket.emit('STOCK', lobby,  stock)`\
 
 
 ## Player
-`socket.on('STOCK', stock )`\
+`socket.on('STOCK', socket, stock )`\
 stock --> `const stock = {`
 `stockName = "NameOfStock",`
 `status: true/false`
-`}`
+`}`\
+
+socket --> player who activated the stock minigame
 
 Player will read the stock argument and ckeck if he has the stock. If he has the stock, check the status.\
 red --> false\
@@ -49,8 +51,8 @@ False --> +20000 * amountOfStock
 UI Stuff --> Dialog usw.
 
 ## Server
-`socket.on('STOCK', stock )`\
+`socket.on('STOCK', room, stock  )`\
 Server will update the player object\
-`socket.to(room).emit(‘STOCK’, stock)`
+`socket.to(room).emit(‘STOCK’, socket.id, stock)`
 
 
