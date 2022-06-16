@@ -22,6 +22,10 @@ Server update the player object
 `socket.to(room).emit(‘AUCTION’, socket.id, difference)`
 # Race
 [Mulitplayer]
+## Current Player
+## Players
+## Server
+
 4 * [0 - 9] matrix
 random player index  + 1 field
 Winner --> + 50 000
