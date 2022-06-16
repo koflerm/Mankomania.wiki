@@ -14,7 +14,7 @@ Winner --> + 50 000
 Loser --> - 50 000
 
 # Stock
-[Singleplayer but with multiplayer elements]\
+[Singleplayer but with multiplayer elements]
 ## Current Player
 If the stock wheel turns black for the stock, if the player has the stock, he will increase the amount of money (20000 * countForChoosenStock)
 
