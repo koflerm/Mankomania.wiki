@@ -1,11 +1,25 @@
 # Auction
 [Singleplayer]
 
-first pay itemprice
-second get itemprice * n
-socket.emit('AUCTION', difference)
+## Current Player
+Player pay(loose) itemprice\
+Player get the itemprice * n, n --> multiplicator\
+Player update the playe object with itemprice * n\
+difference --> itemprice * n\
+`socket.emit('AUCTION' , lobby, difference)`
 
+## Players
+`socket.on('AUCTION', socket, difference)`\
+socket --> socketID of the current player
+difference --> amount of money\
+Players update the player object of the current player with difference
+## Server
+`socket.on('AUCTION', (room, difference))`
+room --> lobbyID\
+difference --> amount of money
+Server update the player object
 
+`socket.to(room).emit(‘AUCTION’, socket.id, difference)`
 # Race
 [Mulitplayer]
 4 * [0 - 9] matrix
