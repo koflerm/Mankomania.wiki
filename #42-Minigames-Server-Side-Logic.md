@@ -7,14 +7,15 @@ Player get the mulitplicator\
 Player calculate the amountFromTheBank = itemprice * mulitplicator\
 
 Player update the player object (money) with the amountFromTheBank(+) 
-Player create an object
-`let auctionObject = {`
+Player create an object\
+ ` let auctionObject = {`
                 `itemprice: itemprice,`
                 `multiplicator: multiplicator,`
                 `moneyFromTheBank: moneyFromTheBank,`
                 `difference: -itemprice + moneyFromTheBank,`
                 `moneyToSet:  players[socket.id].money`
-            `}`
+            `}`\
+
 `socket.emit('AUCTION' , lobby, auctionObject)`
 
 ## Players
