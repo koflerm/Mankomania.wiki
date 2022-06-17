@@ -14,7 +14,7 @@ Player create an object\
                 `moneyFromTheBank: moneyFromTheBank,`
                 `difference: -itemprice + moneyFromTheBank,`
                 `moneyToSet:  players[socket.id].money`
-            `}`\
+            `}`
 
 `socket.emit('AUCTION' , lobby, auctionObject)`
 
