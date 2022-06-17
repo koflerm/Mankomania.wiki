@@ -3,21 +3,31 @@
 
 ## Current Player
 Player pay(loose) itemprice\
-Player get the itemprice * n, n --> multiplicator\
-Player update the playe object with itemprice * n\
-difference --> itemprice * n\
-`socket.emit('AUCTION' , lobby, difference)`
+Player get the mulitplicator\
+Player calculate the amountFromTheBank = itemprice * mulitplicator\
+
+Player update the player object (money) with the amountFromTheBank(+) 
+Player create an object
+`let auctionObject = {`
+                `itemprice: itemprice,`
+                `multiplicator: multiplicator,`
+                `moneyFromTheBank: moneyFromTheBank,`
+                `difference: -itemprice + moneyFromTheBank,`
+                `moneyToSet:  players[socket.id].money`
+            `}`
+`socket.emit('AUCTION' , lobby, auctionObject)`
 
 ## Players
-`socket.on('AUCTION', socket, difference)`\
+`socket.on('AUCTION', socket, auctionObject)`\
 socket --> socketID of the current player
-difference --> amount of money\
-Players update the player object of the current player with difference
+auctionObject--> auchtionObject
+Players set the money of the player(socket) with moneyToSet.
+
 ## Server
-`socket.on('AUCTION', (room, difference))`
+`socket.on('AUCTION', (room, auctionObject))`
 room --> lobbyID\
-difference --> amount of money
-Server update the player object
+auctionObject--> auchtionObject
+Server update the player object with moneyToSet
 
 `socket.to(room).emit(‘AUCTION’, socket.id, difference)`
 # Race
